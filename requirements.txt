@@ -1,0 +1,24 @@
+# Core LangChain & LangGraph
+langchain
+langchain-core
+langchain-community
+langchain-huggingface
+langgraph
+
+# LLM Providers
+huggingface-hub
+google-genai
+
+# Web Research (optional but recommended)
+langchain-community
+tavily-python
+
+# Output Parsing & Validation
+pydantic>=2.0
+
+# Frontend
+streamlit
+pandas
+
+# Utilities
+python-dotenv
